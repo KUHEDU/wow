@@ -240,7 +240,7 @@ html:not(.js) .t3 .embw,html:not(.js) .t3p{transform:none;opacity:1}html:not(.js
 .vc .embw::before{opacity:.8}
 .vc .vwhen{margin-top:22px;font-size:clamp(14px,1.35vw,20px);font-weight:500;color:#A8A8B2}
 .vis-h span,.vc h3 span{display:inline-block}
-.vc h3{margin-top:8px;font-size:clamp(19px,2.3vw,34px);font-weight:800;line-height:1.26;letter-spacing:-.03em;color:#F5F3F3}
+.vc h3{margin-top:22px;font-size:clamp(19px,2.3vw,34px);font-weight:800;line-height:1.26;letter-spacing:-.03em;color:#F5F3F3}
 .vis-in[data-i="0"] .vc:nth-child(1),.vis-in[data-i="1"] .vc:nth-child(2),.vis-in[data-i="2"] .vc:nth-child(3),.vis-in[data-i="3"] .vc{opacity:1;transform:none}
 .vfin{margin-top:clamp(40px,7vh,84px);opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform 1.1s var(--ease)}
 .vis-in[data-i="3"] .vfin{opacity:1;transform:none}
@@ -417,7 +417,7 @@ html.embed{scrollbar-gutter:stable}html.elock{overflow:hidden}
   .f-how b{display:block;margin-bottom:2px}
   .f-mb{grid-template-columns:minmax(0,1fr);gap:16px}
   .vis{grid-template-columns:1fr;gap:16px;margin-top:20px}.vc{display:grid;grid-template-columns:58px 1fr;column-gap:16px;align-items:center}
-  .vc .embw{width:58px;grid-row:1/3}.vc .vwhen{margin-top:0}.vc h3{margin-top:2px}
+  .vc .embw{width:58px}.vc h3{margin-top:0}
   .vfin{margin-top:28px}
 }
 @media (max-width:900px){
@@ -429,7 +429,7 @@ html.embed{scrollbar-gutter:stable}html.elock{overflow:hidden}
   .end-in{grid-template-columns:1fr}.sl2{grid-template-columns:112px 1fr}
 }
 @media (max-width:900px) and (orientation:landscape) and (max-height:540px){
-  .vis{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:12px}.vc{display:block}.vc .embw{width:42px}.vc .vwhen{margin-top:8px;font-size:12px}.vc h3{font-size:17px}.vis-sc .h2{font-size:22px;margin-top:6px}.vfin{margin-top:14px}.vfin p{font-size:24px;margin-top:8px}
+  .vis{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:12px}.vc{display:block}.vc .embw{width:42px}.vc h3{margin-top:8px;font-size:17px}.vis-sc .h2{font-size:22px;margin-top:6px}.vfin{margin-top:14px}.vfin p{font-size:24px;margin-top:8px}
   .ff{transform:scale(calc(.6 + .4*var(--k)));margin-top:calc((1 - var(--k))*16vh);overflow:hidden}.snd{top:auto;bottom:9%;transform-origin:50% 100%}.film-head{top:60px;opacity:calc(1 - var(--p,0)*5)}.film-head .h2{font-size:22px}
   .hero h1{font-size:30px}.hero-t{margin-top:4px}.t3p{font-size:30px}.t3 .embw{width:46px}.three{gap:8px}.g9 img{width:54px}.t3h{font-size:30px;margin-top:10px}}
 @media (max-width:560px){.hero{height:200vh}.three-sc{height:380vh}.vis-sc{height:250vh}.letter .ph{display:block}}
@@ -553,9 +553,9 @@ html.embed{scrollbar-gutter:stable}html.elock{overflow:hidden}
   <p class="eb">우리가 그리는 내일</p>
   <h2 class="h2 vis-h"><span>아홉 문장이 일상이 될 때,</span> <span>건국대병원은</span></h2>
   <div class="vis">
-   <div class="vc w1"><span class="embw w1"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#egg)"/><circle r="100" fill="url(#hlg)"/><g class="icog"><path class="ico" pathLength="1" d="M-44.00,3.00 L-15.00,33.00 L47.00,-20.00" transform="translate(2,4.5)" fill="none" stroke="#0A5A2A" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fig)"/><path class="ico" pathLength="1" d="M-44.00,3.00 L-15.00,33.00 L47.00,-20.00" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><p class="vwhen">표준을 확인하는 습관이 쌓일 때,</p><h3><span>환자가 믿을 수 있는</span> <span>병원</span></h3></div>
-   <div class="vc w2"><span class="embw w2"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#ego)"/><circle r="100" fill="url(#hlo)"/><g class="icog"><path class="ico" pathLength="1" d="M-40.17,25.86 A45.50,45.50 0 0 0 40.17,25.86" transform="translate(2,4.5)" fill="none" stroke="#8A2A10" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fio)"/><path class="ico" pathLength="1" d="M-40.17,25.86 A45.50,45.50 0 0 0 40.17,25.86" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><p class="vwhen">역할의 빈 틈을 함께 채울 때,</p><h3><span>서로에게 기댈 수 있는</span> <span>든든한 조직</span></h3></div>
-   <div class="vc w3"><span class="embw w3"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#egb)"/><circle r="100" fill="url(#hlb)"/><g class="icog"><path class="ico" pathLength="1" d="M-31.00,36.00 L39.00,-43.00 M-8.00,-45.00 L40.00,-45.00 L40.00,2.00" transform="translate(2,4.5)" fill="none" stroke="#26307A" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fib)"/><path class="ico" pathLength="1" d="M-31.00,36.00 L39.00,-43.00 M-8.00,-45.00 L40.00,-45.00 L40.00,2.00" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><p class="vwhen">‘굳(good)!’이 자연스러울 때,</p><h3><span>새로운 시도를</span> <span>두려워하지 않는 조직</span></h3></div>
+   <div class="vc w1"><span class="embw w1"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#egg)"/><circle r="100" fill="url(#hlg)"/><g class="icog"><path class="ico" pathLength="1" d="M-44.00,3.00 L-15.00,33.00 L47.00,-20.00" transform="translate(2,4.5)" fill="none" stroke="#0A5A2A" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fig)"/><path class="ico" pathLength="1" d="M-44.00,3.00 L-15.00,33.00 L47.00,-20.00" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><h3><span>환자가 믿을 수 있는</span> <span>병원</span></h3></div>
+   <div class="vc w2"><span class="embw w2"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#ego)"/><circle r="100" fill="url(#hlo)"/><g class="icog"><path class="ico" pathLength="1" d="M-40.17,25.86 A45.50,45.50 0 0 0 40.17,25.86" transform="translate(2,4.5)" fill="none" stroke="#8A2A10" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fio)"/><path class="ico" pathLength="1" d="M-40.17,25.86 A45.50,45.50 0 0 0 40.17,25.86" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><h3><span>서로에게 기댈 수 있는</span> <span>든든한 조직</span></h3></div>
+   <div class="vc w3"><span class="embw w3"><svg class="emb" viewBox="-100 -100 200 200" aria-hidden="true"><circle r="100" fill="url(#egb)"/><circle r="100" fill="url(#hlb)"/><g class="icog"><path class="ico" pathLength="1" d="M-31.00,36.00 L39.00,-43.00 M-8.00,-45.00 L40.00,-45.00 L40.00,2.00" transform="translate(2,4.5)" fill="none" stroke="#26307A" stroke-opacity=".35" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#fib)"/><path class="ico" pathLength="1" d="M-31.00,36.00 L39.00,-43.00 M-8.00,-45.00 L40.00,-45.00 L40.00,2.00" fill="none" stroke="#fff" stroke-width="20.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span><h3><span>새로운 시도를</span> <span>두려워하지 않는 조직</span></h3></div>
   </div>
   <div class="vfin"><i></i><p><span class="ph">그 멋진 여정,</span> <span class="ph">이제 우리 모두</span> <span class="ph">함께 시작합니다</span></p></div>
  </div></div></div>
