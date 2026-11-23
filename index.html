@@ -770,6 +770,14 @@ vs.addEventListener('pointerdown',e=>{drag=true;vs.setPointerCapture(e.pointerId
 vs.addEventListener('pointermove',e=>{if(drag)seek(e)});vs.addEventListener('pointerup',()=>{drag=false;clearTimeout(sc);sc=setTimeout(()=>ff.classList.remove('showc'),2500)});
 vs.addEventListener('keydown',e=>{if(!v.duration)return;if(e.key==='ArrowRight'){v.currentTime=Math.min(v.duration-.1,v.currentTime+10);e.preventDefault()}else if(e.key==='ArrowLeft'){v.currentTime=Math.max(0,v.currentTime-10);e.preventDefault()}});
 })();
+
+/* 더 알아보기: 펼쳐도 엠블럼 제자리 */
+document.querySelectorAll('.feat').forEach(f=>{const im=f.querySelector('.f-img'),dt=f.querySelector('.f-more'),sm=dt&&dt.querySelector('summary');if(!im||!sm)return;
+  const free=()=>{im.style.alignSelf='';im.style.marginTop=''};
+  const pin=()=>{const t=im.getBoundingClientRect().top-f.getBoundingClientRect().top;im.style.alignSelf='start';im.style.marginTop=t+'px'};
+  sm.addEventListener('click',()=>{if(!dt.open)pin()});
+  dt.addEventListener('toggle',()=>{if(!dt.open)free()});
+  addEventListener('resize',()=>{if(dt.open){free();dt.open=false;pin();dt.open=true}},{passive:true})});
 </script>
 </body>
 </html>
