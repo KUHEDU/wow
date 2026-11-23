@@ -283,8 +283,8 @@ html:not(.js) .vc{opacity:1;transform:none}html:not(.js) .vfin{opacity:1;transfo
 .cp-h em{font-style:normal;background:var(--tri);-webkit-background-clip:text;background-clip:text;color:transparent}
 .cp-info{margin-top:clamp(18px,2vw,26px);display:flex;flex-wrap:wrap;gap:8px}
 .cp-info span{padding:9px 16px;border-radius:999px;background:#F3F1F2;font-size:clamp(14px,1.25vw,18px);font-weight:700}
-.fl5{--g:clamp(14px,1.8vw,28px);list-style:none;position:relative;margin-top:clamp(44px,6vw,84px);display:grid;grid-template-columns:repeat(4,1fr);gap:var(--g)}
-.fl5::before,.fl5::after{content:'';position:absolute;left:22px;right:calc((100% - 3*var(--g))/4 - 22px);top:21px;height:3px;border-radius:2px;background:#E6E4E8}
+.fl5{--g:clamp(14px,1.8vw,28px);list-style:none;position:relative;margin-top:clamp(44px,6vw,84px);display:grid;grid-template-columns:repeat(5,1fr);gap:var(--g)}
+.fl5::before,.fl5::after{content:'';position:absolute;left:22px;right:calc((100% - 4*var(--g))/5 - 22px);top:21px;height:3px;border-radius:2px;background:#E6E4E8}
 .fl5::after{background:var(--tri);transform:scaleX(var(--p,0));transform-origin:left;transition:transform .6s cubic-bezier(.5,0,.2,1)}
 .js .f5 h3,.js .f5 p,.js .f5 .gift{opacity:.28;transition:opacity .7s ease}
 .cp-any{margin-top:clamp(48px,6vw,80px);padding-top:clamp(24px,3vw,36px);border-top:1px solid #d2d2d7}
@@ -584,10 +584,11 @@ html.embed{scrollbar-gutter:stable}html.elock{overflow:hidden}
   <h2 class="cp-h ln"><span style="--i:0">점심 먹고,</span><span style="--i:1"><em>WOW 하러 오세요!</em></span></h2>
   <div class="cp-info rv"><span>12.1(화) – 12.2(수)</span><span>11:30 – 13:30</span><span>직원식당 앞</span></div>
   <ol class="fl5" id="fl5">
-   <li class="f5 rv"><span class="n">1</span><h3>리플렛·스티커 받고,<br>맛있게 점심!</h3><p>입구에서 리플렛과 WOW 스티커를 함께 받아요. 식사하면서 아홉 문장을 읽어 보세요</p></li>
-   <li class="f5 rv" style="--d:.08s"><span class="n">2</span><h3>WOW 퀴즈<br>풀기</h3><p>이 문장, 진짜 우리 WOW일까? O·X로 맞혀 보세요</p><span class="gift">다 풀면 키캡 본체</span></li>
-   <li class="f5 rv" style="--d:.16s"><span class="n">3</span><h3>키캡존에서<br>키캡 받기</h3><p>룰렛을 돌려 나온 문장 3개가 내 키캡 3개! WOW 아크릴까지 함께 받아 완성해요</p><span class="gift">1인 1개</span></li>
-   <li class="f5 rv" style="--d:.24s"><span class="n">4</span><h3>나의 다짐<br>한 줄 붙이기</h3><p>마음에 드는 문장에 나의 다짐 한 줄!</p></li>
+   <li class="f5 rv"><span class="n">1</span><h3>리플렛 받고,<br>맛있게 점심!</h3><p>입구에서 리플렛과 WOW 스티커를 함께 받아요. 식사하면서 아홉 문장을 읽어 보세요</p></li>
+   <li class="f5 rv" style="--d:.08s"><span class="n">2</span><h3>WOW 퀴즈<br>풀기</h3><p>이 문장, 진짜 우리 WOW일까? O·X로 맞혀 보세요</p></li>
+   <li class="f5 rv" style="--d:.16s"><span class="n">3</span><h3>키링 재료<br>받기</h3><p>퀴즈를 마치면 바로 옆에서 WOW 아크릴과 키캡 본체를 받아요</p></li>
+   <li class="f5 rv" style="--d:.24s"><span class="n">4</span><h3>나의 다짐<br>한 줄 쓰기</h3><p>마음에 드는 문장에 나의 다짐 한 줄을 써서 붙여요</p></li>
+   <li class="f5 rv" style="--d:.32s"><span class="n">5</span><h3>룰렛 돌려<br>키캡 받기</h3><p>나온 문장 3개가 내 키캡 3개! 본체에 꽂으면 나만의 WOW 키링 완성</p><span class="gift">1인 1개</span></li>
   </ol>
   <div class="cp-any rv"><p class="cp-any-e">순서와 상관없이, 언제든</p><h3>와우네컷 찰칵!</h3><p>줄을 서서 기다렸다가, 동료와 함께 오늘의 WOW를 사진으로 남겨요</p></div>
  </div>
